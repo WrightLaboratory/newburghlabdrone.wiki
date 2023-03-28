@@ -1,4 +1,4 @@
-## 2023-03-28
+## 2023-03-28 [LBN]
 The channels below are re-indexed in the concat class, such that:
 
 Epols = [0,2,4,6,8,10,12,14]
@@ -12,16 +12,11 @@ Plotting centroid X, Y from the co-polarized Gaussian fits, the conclusion is:
 - input 13: for N pol flights (should be copol), this signal is always NaN (maps have no data). We should not use this channel ever. Pranav's notes '13 should be the nothing since reserved for clock signal.'
 - input 6 : no good amplitude fits for any flights. 
 - input 7: amplitudes are all nearly identical for all flights no matter the attenuation. Something screwy here. 
-Recommend using only inputs 0/1; 2/3; 8/9; 10/11; 14/15
 
-## 2023-02-03
 
-Channel mapping for drone (at least in flights 533-535 in Aug 2021):
+**Recommend using only inputs 0/1; 2/3; 8/9; 10/11; 14/15**
 
-Epols = [0,3,4,7,9,10,12,14] corresponding to dish [0,1,2,3,4,5,6,7]
+<img width="590" alt="Screen Shot 2023-03-28 at 4 13 44 PM" src="https://user-images.githubusercontent.com/7266917/228359271-ba265b71-35d3-4c0a-8a51-ad27d485c422.png">
 
-Npols = [1,2,5,6,8,11,13,15] corresponding to dish [0,1,2,3,4,5,6,7]
-
-(channel indexes 7, 12, 13 bad)
 
 
