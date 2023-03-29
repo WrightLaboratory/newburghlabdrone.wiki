@@ -1,6 +1,6 @@
 ## 2023-03-29 [LBN]
 
-Investigated amplitude of the Oct signals. The conclusion was that the attenuation in the notes were wrong, the 'final' numbers are included in the table below. 
+Investigated amplitude of the Oct signals. The conclusion was that the attenuation in the notes do not match the data, the 'final' numbers are included in the table below, however these attenuations are 'round numbers' (perhaps a wierd attenuator got added, etc). 
 
 After pickling, yamling, and fitting, the final list of 'OK' flights for analysis is in the table below. Ok here means: the validation plots in the tutorial notebook looked good/converged, the Gaussian fits for the co-pol channels vs frequency were in the right range, and a co-pol and cross-pol map at freq index 900 (448 MHz) looked like a co or cross map. 
 
