@@ -1,26 +1,39 @@
 ## 2023-03-29 [LBN]
+
+Investigated amplitude of the Oct signals. The conclusion was that the attenuation in the notes were wrong, the 'final' numbers are included in the table below. With these, the Oct Gaussian amplitudes look consistent with the 46dB flights, but the 40dB flights are suppressed.
+
+
+
+
+![download (1)](https://user-images.githubusercontent.com/7266917/228662849-d453aed0-6cd6-4e9e-8871-8cd4c5633bbe.png)
+
+
+
+
+
+
 After pickling, yamling, and fitting, the final list of 'OK' flights for analysis is in the table below. Ok here means: the validation plots in the tutorial notebook looked good/converged, the Gaussian fits for the co-pol channels vs frequency were in the right range, and a co-pol and cross-pol map at freq index 900 (448 MHz) looked like a co or cross map. 
 
 Drone aligned N, EW grids:
 * 200m grid --- 36dB attn --- Flight 533
 * 100m grid --- 46dB attn --- Flight 619
-* 200m grid --- 30dB attn --- Flight 647
+* 200m grid --- 40dB attn --- Flight 647
 
 Drone aligned N, NS grids:
 * 100m grid --- 43dB attn --- Flight 536
 * 100m grid --- 46dB attn --- Flight 618
 * 100m grid --- 46dB attn --- Flight 623 *(South pol)
-* 200m grid --- 36dB attn --- Flight 625
-* 200m grid --- 30dB attn --- Flight 646
+* 200m grid --- 46dB attn --- Flight 625
+* 200m grid --- 40dB attn --- Flight 646
 
 Drone aligned E, EW grids:
 * 200m grid --- 36dB attn --- Flight 535
-* 200m grid --- 30dB attn --- Flight 649
+* 200m grid --- 40dB attn --- Flight 649
 
 Drone aligned E, NS grids:
 * 200m grid --- 36dB attn --- Flight 534
 * 100m grid --- 46dB attn --- Flight 620
-* 200m grid --- 30dB attn --- Flight 648
+* 200m grid --- 40dB attn --- Flight 648
 
 An improved version of the figure, now median'ed across frequencies with dishes labelled (by 'index', so I don't know if this is the actual dish labels from Pranav):
 ![download](https://user-images.githubusercontent.com/7266917/228574479-e6cfa893-bf5d-4be2-8c7f-0c65a2c0ff7b.png)
