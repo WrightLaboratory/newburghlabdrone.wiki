@@ -22,6 +22,10 @@ Drone aligned E, NS grids:
 * 100m grid --- 46dB attn --- Flight 620
 * 200m grid --- 30dB attn --- Flight 648
 
+An improved version of the figure, now median'ed across frequencies with dishes labelled (by 'index', so I don't know if this is the actual dish labels from Pranav):
+![download](https://user-images.githubusercontent.com/7266917/228574479-e6cfa893-bf5d-4be2-8c7f-0c65a2c0ff7b.png)
+
+
 ***
 
 
