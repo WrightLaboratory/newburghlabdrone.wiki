@@ -1,3 +1,30 @@
+## 2023-03-29 [LBN]
+After pickling, yamling, and fitting, the final list of 'OK' flights for analysis is in the table below. Ok here means: the validation plots in the tutorial notebook looked good/converged, the Gaussian fits for the co-pol channels vs frequency were in the right range, and a co-pol and cross-pol map at freq index 900 (448 MHz) looked like a co or cross map. 
+
+Drone aligned N, EW grids:
+* 200m grid --- 36dB attn --- Flight 533
+* 100m grid --- 46dB attn --- Flight 619
+* 200m grid --- 30dB attn --- Flight 647
+
+Drone aligned N, NS grids:
+* 100m grid --- 43dB attn --- Flight 536
+* 100m grid --- 46dB attn --- Flight 618
+* 100m grid --- 46dB attn --- Flight 623 *(South pol)
+* 200m grid --- 36dB attn --- Flight 625
+* 200m grid --- 30dB attn --- Flight 646
+
+Drone aligned E, EW grids:
+* 200m grid --- 36dB attn --- Flight 535
+* 200m grid --- 30dB attn --- Flight 649
+
+Drone aligned E, NS grids:
+* 200m grid --- 36dB attn --- Flight 534
+* 100m grid --- 46dB attn --- Flight 620
+* 200m grid --- 30dB attn --- Flight 648
+
+***
+
+
 ## 2023-03-28 [LBN]
 The channels below are re-indexed in the concat class, such that:
 
