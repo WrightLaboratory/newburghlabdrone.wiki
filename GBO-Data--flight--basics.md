@@ -1,16 +1,6 @@
 ## 2023-03-29 [LBN]
 
-Investigated amplitude of the Oct signals. The conclusion was that the attenuation in the notes were wrong, the 'final' numbers are included in the table below. With these, the Oct Gaussian amplitudes look consistent with the 46dB flights, but the 40dB flights are suppressed.
-
-
-
-
-![download (1)](https://user-images.githubusercontent.com/7266917/228662849-d453aed0-6cd6-4e9e-8871-8cd4c5633bbe.png)
-
-
-
-
-
+Investigated amplitude of the Oct signals. The conclusion was that the attenuation in the notes were wrong, the 'final' numbers are included in the table below. 
 
 After pickling, yamling, and fitting, the final list of 'OK' flights for analysis is in the table below. Ok here means: the validation plots in the tutorial notebook looked good/converged, the Gaussian fits for the co-pol channels vs frequency were in the right range, and a co-pol and cross-pol map at freq index 900 (448 MHz) looked like a co or cross map. 
 
