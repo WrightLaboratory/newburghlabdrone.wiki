@@ -25,8 +25,10 @@ Drone aligned E, NS grids:
 * 100m grid --- 46dB attn --- Flight 620
 * 200m grid --- 40dB attn --- Flight 648
 
-An improved version of the figure, now median'ed across frequencies with dishes labelled (by 'index', so I don't know if this is the actual dish labels from Pranav):
-![download](https://user-images.githubusercontent.com/7266917/228574479-e6cfa893-bf5d-4be2-8c7f-0c65a2c0ff7b.png)
+Centroids median'ed across frequencies with indices and dishes labelled. Black cross denotes median centroid from all flights; red x denotes site.coords (coords) and site.chmap (labels) locations:
+
+![download (2)](https://user-images.githubusercontent.com/7266917/229130695-373ad2ae-35c4-4a30-a772-5ce872191f53.png)
+
 
 
 ***
