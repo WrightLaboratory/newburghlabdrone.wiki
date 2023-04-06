@@ -1,3 +1,10 @@
+## 2023-04-06 [LBN]
+
+Timing offsets (code version before April 03 updates from Will). All time offsets are negative. Generally the Oct flights (600) had the largest deviations, but many were around -1.5 sec (which is similar to 2/4 Aug flights).
+
+![download (2)](https://user-images.githubusercontent.com/7266917/230411052-72f9820d-3b66-4368-92a0-c7e36b9ccecc.png)
+
+
 ## 2023-03-29 [LBN]
 
 Investigated amplitude of the Oct signals. The conclusion was that the attenuation in the notes do not match the data, the 'final' numbers are included in the table below, however these attenuations are 'round numbers' (perhaps a wierd attenuator got added, etc). 
