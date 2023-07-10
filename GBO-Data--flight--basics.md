@@ -1,3 +1,7 @@
+# 2023-07-10 [JAD]
+We are seeing jumps in x-sig between frequencies at low frequencies for dishes 14 and 11 so we are not currently including them in analysis. 
+
+
 # 2023-06-01 [LBN]
 Amplitude correction based on minimizing the median of map residuals within a cartesian annulus of 20-40m is complete. The pickle files with those amplitudes are located here:
 /hirax/GBO_Analysis_Outputs/amplitude_corrections/
