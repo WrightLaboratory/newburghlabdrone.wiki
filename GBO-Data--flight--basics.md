@@ -1,7 +1,8 @@
 # 2023-07-10 [JAD]
-We are seeing jumps in x-sig between frequencies at low frequencies for dishes 14 and 11 so we are not currently including them in analysis. 
+We are seeing jumps in x-sig and  y-sig between frequencies at low frequencies for dishes 14 and 11 so we are not currently including them in analysis. 
 ![image](https://github.com/WrightLaboratory/newburghlabdrone/assets/135991669/52233ee3-b463-4385-b706-0fc9de8c28ee)
 ![image](https://github.com/WrightLaboratory/newburghlabdrone/assets/135991669/4971a97c-2b2b-438d-b0d3-876792f6ffa2)
+![image](https://github.com/WrightLaboratory/newburghlabdrone/assets/135991669/b502e6ab-bef7-428b-8029-55a88715b461)
 
 
 # 2023-06-01 [LBN]
