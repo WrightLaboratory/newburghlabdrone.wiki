@@ -1,10 +1,19 @@
 # 2024-02-01 [LBN]
 
-During the course of FWHM investigations, in addition to input 9 being saturated for ALL flights, the FWHMs are just very off for flight 536 (43dB). 
+During the course of FWHM investigations, in addition to input 9 being saturated for ALL flights, the FWHMs are just very off for flight 536 (43dB). It appears at many frequencies and inputs this flight is saturated. Previously I was using this as a main-beam flight (so masking its outer region, and including its inner region). Plan is to exclude this flight from the coadding.
 
-# 2024-01-17 [LBN]
+![download](https://github.com/WrightLaboratory/newburghlabdrone/assets/7266917/0aa903ba-f877-4336-92a0-a2ceaf9148ca)
 
-Input 9 is saturated in all 46dB flights (all main beam flights), thus the maps would be unreliable for this input. 
+
+![FL536_compressed](https://github.com/WrightLaboratory/newburghlabdrone/assets/7266917/8991c5f9-9dc3-4819-b132-d130c9adf94a)
+
+
+
+Input 9 is saturated in all 46dB flights (all main beam flights), all maps would be unreliable for this input. Comparison at freqind 900, for flight 618 (reference flight)
+
+![Input9_compressed](https://github.com/WrightLaboratory/newburghlabdrone/assets/7266917/0e5aada6-bea4-454f-871e-d242411c7c56)
+
+
 
 # 2023-07-10 [JAD]
 We are seeing jumps in x-sig and  y-sig between frequencies at low frequencies for dishes 14 and 11 so we are not currently including them in analysis. 
