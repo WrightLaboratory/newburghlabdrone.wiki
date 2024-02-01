@@ -1,3 +1,7 @@
+# 2024-02-01 [LBN]
+
+During the course of FWHM investigations, in addition to input 9 being saturated for ALL flights, the FWHMs are just very off for flight 536 (43dB). 
+
 # 2024-01-17 [LBN]
 
 Input 9 is saturated in all 46dB flights (all main beam flights), thus the maps would be unreliable for this input. 
